@@ -1,0 +1,6 @@
+{
+  "name": "GharHaus - Furniture & Home Products",
+  "description": "A modern furniture and home products e-commerce store with PKR pricing, rich product catalog, custom filters, cart, wishlist, and complete checkout experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
